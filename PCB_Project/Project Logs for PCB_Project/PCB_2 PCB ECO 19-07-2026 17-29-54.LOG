@@ -1,0 +1,2 @@
+Removed Pin From Net: NetName=SPI1_NSS Pin=U3-14
+Added Pin To Net: NetName=SPI1_NSS Pin=U3-17

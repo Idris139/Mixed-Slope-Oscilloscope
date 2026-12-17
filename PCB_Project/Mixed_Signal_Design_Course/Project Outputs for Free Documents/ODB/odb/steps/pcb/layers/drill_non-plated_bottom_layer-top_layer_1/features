@@ -1,0 +1,23 @@
+UNITS=MM
+#Layer_Color=9474304
+#
+#Feature symbol names
+#
+$0 r650.00124
+
+#
+#Feature attribute names
+#
+@0 .geometry
+@1 .drill
+
+#
+#Feature attribute text strings
+#
+&0 Pad_Simple_X325.0006Y325.0006H650.0012C1666.0012
+
+#
+#Layer features
+#
+P 43.39640038 50.7802007 0 P 0 0 ;0=0,1=1
+P 43.39640038 56.5601993 0 P 0 0 ;0=0,1=1

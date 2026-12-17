@@ -1,0 +1,10 @@
+Output: Electrical Rules Check
+Type  : ERC
+From  : Project [PCB_Project.PrjPcb]
+   Generated File[PCB_Project.html]
+
+
+Files Generated   : 1
+Documents Printed : 0
+
+Finished Output Generation At 14:41:45 On 20-07-2026

@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=USB_P Pin=FL1-3
+Removed Pin From Net: NetName=USB_N Pin=FL1-4
+Added Pin To Net: NetName=USB_N Pin=FL1-3
+Added Pin To Net: NetName=USB_P Pin=FL1-4

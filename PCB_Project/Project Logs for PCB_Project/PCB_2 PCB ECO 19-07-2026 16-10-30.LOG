@@ -1,0 +1,12 @@
+Removed Member From Class: ClassName=50 O Member=NetD2_2
+Removed Member From Class: ClassName=50 O Member=NetD3_2
+Removed Member From Class: ClassName=50 O Member=NetD4_2
+Removed Member From Class: ClassName=50 O Member=NetD5_2
+Change Net Name : Old Net Name=NetD2_2 New Net Name=CONN_SWDIO
+Change Net Name : Old Net Name=NetD3_2 New Net Name=CONN_SWO
+Change Net Name : Old Net Name=NetD4_2 New Net Name=CONN_NRST
+Change Net Name : Old Net Name=NetD5_2 New Net Name=CONN_SWCLK
+Added Member To Class: ClassName=50 O Member=Wire CONN_NRST
+Added Member To Class: ClassName=50 O Member=Wire CONN_SWCLK
+Added Member To Class: ClassName=50 O Member=Wire CONN_SWDIO
+Added Member To Class: ClassName=50 O Member=Wire CONN_SWO

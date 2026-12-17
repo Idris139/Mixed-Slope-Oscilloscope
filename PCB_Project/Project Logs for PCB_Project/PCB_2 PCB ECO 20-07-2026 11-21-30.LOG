@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=DAC_NCLR Pin=U3-21
+Removed Pin From Net: NetName=DAC_NLDAC Pin=U3-22
+Added Pin To Net: NetName=DAC_NLDAC Pin=U3-21
+Added Pin To Net: NetName=DAC_NCLR Pin=U3-22

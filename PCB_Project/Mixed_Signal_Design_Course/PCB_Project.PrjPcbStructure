@@ -1,0 +1,4 @@
+Record=TopLevelDocument|FileName=ADC_FE.SchDoc|SheetNumber=3
+Record=NoMainPathDocument|SourceDocument=ADC_FE.SchDoc|FileName=DAC.SchDoc|SheetNumber=4
+Record=NoMainPathDocument|SourceDocument=ADC_FE.SchDoc|FileName=Power_Supply.SchDoc|SheetNumber=1
+Record=NoMainPathDocument|SourceDocument=ADC_FE.SchDoc|FileName=USB_Controller.SchDoc|SheetNumber=2
